@@ -16,16 +16,26 @@ the game's data from your own 1.12.1 install without writing to it.
 - Windows 10/11 64-bit and a GPU with Vulkan or DirectX 12.
 - Your own **World of Warcraft 1.12.1 (build 5875)** client: the folder with `WoW.exe` and `Data\`.
 - Your own **Dark Souls Remastered** (Steam): the combat animations are built from it on the first start. They are the heart of the game.
-- [Rust](https://rustup.rs) (the right toolchain is picked automatically from `rust-toolchain.toml`).
 
-**Build and start:** clone or download the repository and double-click **`Play.bat`**. It builds the
-game the first time (10-20 minutes) and starts it. Or from a terminal:
+**Install and play (recommended):** download **`WoW-Souls-Setup.exe`** from the
+[latest release](https://github.com/jackke88/wow-souls/releases/latest) and run it. There is no
+archive to unpack and no Rust toolchain to install: it installs into `%LocalAppData%\Programs\WoW Souls`,
+adds Start Menu and Desktop shortcuts, and launches the game.
+
+<details>
+<summary>Or build from source with <code>Play.bat</code> (requires Rust)</summary>
+
+Install [Rust](https://rustup.rs) (the right toolchain is picked automatically from `rust-toolchain.toml`),
+clone or download the repository and double-click **`Play.bat`**. It builds the game the first time
+(10-20 minutes) and starts it. Or from a terminal:
 
 ```powershell
-git clone <this repository> wow-souls
+git clone https://github.com/jackke88/wow-souls.git
 cd wow-souls
 .\Play.bat
 ```
+
+</details>
 
 **First start**
 
